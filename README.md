@@ -1,6 +1,6 @@
 # Real-Time Fire & Smoke Detection System (YOLOv8)
 
-![CI](https://github.com/duy12345-6789/yolo-fire-smoke-detection/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/NamNN-AI/yolo-fire-smoke-detection/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-00FFFF?logo=ultralytics&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CUDA%2012.4-EE4C2C?logo=pytorch&logoColor=white)
