@@ -1,0 +1,16 @@
+# Environments & secrets
+.venv/
+venv/
+.env
+user_settings.json
+
+# Runtime logs & generated alerts
+server.log
+alerts/
+alert_images/
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
